@@ -7,7 +7,7 @@ Programmet körs genom att starta `main`-metoden i filen `Main.java` (med den gr
 Tycker hela intelliJ är ett fel jämfört med vs code med spell checking och autocomplete o sånt man måste stänga av. Annars har det inte vart så mycket dom flesta röda raderna försvann när hela den `.java` filen var färdigskriven.
 
 ## 3. Hjälpmedel:
-Mycket Youtube och google, lite gemini när jag körde fast med själva java kod strukturen då jag är mer van vid python och för att formatera README.
+Mycket Youtube och google, lite gemini när jag körde fast med själva java kod strukturen då jag är mer van vid python och för att formatera README. När jag väl använde den så skrev jag om koden lite simplare och tog bort kommentarer den la till då den hallucinerar litegrann.
 
 ## 4. Ny Sort:
 ### Vilka rader du lade till i `Main`:
